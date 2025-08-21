@@ -19,7 +19,7 @@
 
 孤独感の軽減
 特に一人暮らしや人間関係で距離を感じやすい人にとって、ドールの存在は精神的な支えになることもある。
-https://irodoll.co.jp/wp-content/uploads/2025/06/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20240125171013-scaled.jpg
+[![alt](url)](https://irodoll.co.jp/wp-content/uploads/2025/06/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20240125171013-scaled.jpg)
 「変化」ではなく「発見」が起きる
 
 心理学者によると、ラブドールの使用で起こるのは「性的指向の変化」ではなく、もともと心の奥にあった嗜好の発見や受容です。
