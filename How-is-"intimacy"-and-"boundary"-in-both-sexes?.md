@@ -1,0 +1,16 @@
+"Intimacy" and "boundary" in both sexes are complementary communities rather than conflict. Intimacy is the mutual nourishment of the soul; it is the trust that shares the feelings of anger, the warmth of mutual dependence, and the sense of belonging to us is the self adherence, the respect for each other's difference, leaving the independent space, and the perfection of "I".
+## 1.Intimacy is not swallowing, and the boundary is not remote
+Many people assume intimacy "no distinction between you and me," and in fact it sees "the distance", but in fact it is not: intimate intimacy, like an overly entangled vine, has no intimate boundary that suffocates growth of each other, cooling the temperature of the relationship, like an isolated island that separates a high wall. A truly healthy bisexual relationship can be embraced and can stand. 
+![alt](https://www.beyourlover.co.jp/image/cache/catalog/1.nvyoumingqi/yushinoda/4571361303513-710x920h.jpg.webp)
+## 2. imbalance compensation: suffocation or alienation
+The imbalance between intimacy and boundaries is the source of many interpersonal relationships. If you search for intimacy and ignore the boundaries, you will lose yourself. Abandon your own hobby, compromise all the thoughts of the opponent, compromise bottomless, and finally lose yourself in the relationship. 
+
+When the emphasis is placed on the border and lack of intimacy, the relationship becomes colder: it doesn't want to share the worry, refuses the physical contact, and separates everything clearly, and the intimate partner is gradually becoming the "stranger known". The former is "suffocation type intimacy", and the latter is "alienation boundary", and both extremes consume each other's feelings, and the relation gradually collapses in the imbalance. 
+## 3. Wisdom of balance: intimacy is temperature and scale
+It is important to find the balance point of "[オナホール](https://www.beyourlover.co.jp/onahoru/)" to combine intimacy and border. First of all, the need for frank communication is clear to the other party, "I need your attendant", "I need a little space", and you know each of your baselines and expectations, and don't force the difference to respect each other: you don't force the difference between your partner's hobbies and ideas, and don't compel you to fit yourself with your opponent.
+![alt](https://www.beyourlover.co.jp/image/cache/catalog/1.nvyoumingqi/yushinoda/4571361303513.PT02-710x920h.jpg.webp)
+If it is necessary to do the best in the intimacy and give sufficient interest and response, it is expressed in the case of the boundary, and it is not wrapped in guilt. For example, "I want to go to a party with a friend and go to see a movie tomorrow", and I protect my social circles, and I consider the intimate needs of the other party. 
+## Summary
+The beauty of Amity is to intimate each other when they are intimate, and to respect each other at the boundary. Hoping that all couples know: true intimacy is to embrace the tenderness of the border; The true border is a solid baseline that protects intimacy and can keep the relationship long in balance. 
+オナホール:https://www.beyourlover.co.jp/onahoru/
+Website:https://www.beyourlover.co.jp/onahoru/
